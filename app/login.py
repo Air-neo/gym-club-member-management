@@ -11,7 +11,7 @@ from .permissions import ROLE_NAMES
 
 def password_ok(stored, entered):
     """
-    口令比对。实验 14 导入的模拟数据使用 demo_hash_xxx 占位值，
+    口令比对。模拟数据使用 demo_hash_xxx 占位值，
     为便于演示，这里同时接受占位值原文与占位值后缀（如 admin）。
     """
     stored = stored or ""

@@ -12,11 +12,8 @@ VERSION = "V1.0.0"
 BUILD = "2026-12-14"
 
 AUTHOR = [
-    ("姓名", "王润东"),
-    ("班级", "智能软件工程1班"),
-    ("课程", "数据库系统实验"),
-    ("指导教师", "杨厚群"),
-    ("院系", "海南大学计算机科学与技术学院"),
+    ("作者", "王润东"),
+    ("项目", "健身俱乐部会员管理系统"),
 ]
 
 ENV = [
@@ -80,7 +77,7 @@ class AboutPage(BasePage):
             ui.label(box, value, 17, bold=True, bg=T.SURFACE).pack()
             ui.label(box, text, T.S_CAPTION, fg=T.LABEL_3,
                      bg=T.SURFACE).pack()
-        ui.label(c, "实验 15 课程作业成果\n仅供教学演示使用", T.S_CAPTION,
+        ui.label(c, "健身俱乐部会员管理系统\n会员 · 会员卡 · 消费 · 查询统计", T.S_CAPTION,
                  fg=T.LABEL_3, bg=T.SURFACE, justify="center").pack(
             side="bottom", pady=(T.S3, 0))
 
@@ -143,8 +140,8 @@ class AboutPage(BasePage):
     def _copyright(self, parent):
         bar = tk.Frame(parent, bg=T.BG)
         bar.grid(row=1, column=0, columnspan=2, sticky="we", pady=(T.S3, 0))
-        text = ("© 2026 王润东· 海南大学计算机科学与技术学院　"
-                "本软件为《数据库系统实验》实验 15 成果，用于演示数据库应用系统的"
+        text = ("© 2026 王润东　"
+                "本软件为健身俱乐部会员管理系统，用于演示数据库应用系统的"
                 "基本框架、窗体页面设计、控件数据源绑定与查询/更新/删除功能。"
                 "系统内会员资料均为模拟数据。")
         tk.Label(bar, text=text, font=T.F(T.S_CAPTION), fg=T.LABEL_3, bg=T.BG,

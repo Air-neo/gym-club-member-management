@@ -157,7 +157,7 @@ class Application:
         walk(self.root)
 
     def _capture(self, path):
-        """按窗口实际位置截取界面，用于生成实验报告插图。"""
+        """按窗口实际位置截取界面，用于生成界面截图。"""
         try:
             self.root.attributes("-topmost", True)
             self.root.lift()

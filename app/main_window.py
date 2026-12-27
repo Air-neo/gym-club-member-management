@@ -14,7 +14,7 @@ from .db import DBError
 from .pages import PAGES
 from .permissions import can_open, ROLE_NAMES
 
-# 左侧导航：模块 -> 子功能（与实验 14 的系统功能模块图一致）
+# 左侧导航：模块 -> 子功能
 NAV = [
     ("home", "首页", []),
     ("member", "会员管理", [("会员信息", "info"), ("会员修改", "edit"),

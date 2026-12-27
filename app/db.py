@@ -15,7 +15,7 @@ import pymysql
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(BASE_DIR, "config.json")
 
-# 数据库连接默认参数（与实验14中建立的 fitness_club 库一致）
+# 数据库连接默认参数（fitness_club 库）
 DEFAULT_CONFIG = {
     "host": "127.0.0.1",
     "port": 3306,
